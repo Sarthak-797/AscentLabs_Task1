@@ -25,10 +25,10 @@ public class NumberGuessingGame {
             attempts++;
 
             if (guess > number) {
-                System.out.println("Too High! Try again.");
+                System.out.println("High! Try again.");
             }
             else if (guess < number) {
-                System.out.println("Too Low! Try again.");
+                System.out.println("Low! Try again.");
             }
             else {
                 System.out.println("Congratulations! You guessed it correctly.");
